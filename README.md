@@ -8,7 +8,7 @@ Add `ottowebmaster/codex-plugin` as a Codex plugin source, or run `npx skills ad
 
 MCP URL: `https://otto.islaintel.com/api/mcp`
 
-This is the Codex plugin, not the ChatGPT app-directory ZIP. That ZIP is described in [SUBMISSIONS.md](https://github.com/ottowebmaster/otto/blob/main/SUBMISSIONS.md).
+This is the Codex plugin, not the ChatGPT app-directory ZIP. See [ottowebmaster/otto](https://github.com/ottowebmaster/otto) for the main Otto repository.
 
 ## Skills
 
